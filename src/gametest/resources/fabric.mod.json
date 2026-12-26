@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "netherascended-gametest",
+  "version": "1.0.0",
+  "name": "Nether Ascended test",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "dev.netherascended.test.NetherAscendedClientTest"
+    ]
+  },
+  "depends": {
+    "netherascended": "*"
+  }
+}

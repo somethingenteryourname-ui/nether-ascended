@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "netherascended",
+  "version": "${version}",
+  "name": "Nether Ascended",
+  "description": "The Nether, rebuilt: twice as tall, with giant floating islands, rock bridges and lava falls, five mega islands with colossal builds, and much grander fortresses and bastions.",
+  "authors": [
+    "Vorinity_"
+  ],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/netherascended/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.netherascended.NetherAscended"
+    ]
+  },
+  "mixins": [
+    "netherascended.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
