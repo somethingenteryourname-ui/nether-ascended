@@ -11,7 +11,7 @@ final class Wyrm {
 
     static void build(Store s) {
         Isle isle = Isle.make(s, 128, 5100, (x, z, r, n) -> {
-            double k = smooth(46, 70, r);
+            double k = smooth(46, 70, r) * (z > 0 ? smooth(11, 26, Math.abs(x)) : 1);       // flat where the road runs
             double dunes = 5 * Math.abs(fbm2(x / 26.0, z / 40.0, 5101, 2)) * 2;
             return k * (dunes + 13 * ridged(x / 50.0, z / 50.0, 5102, 2) * smooth(84, 112, r));
         }, (x, z, d, r, n) -> {

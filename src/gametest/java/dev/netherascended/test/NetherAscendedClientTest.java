@@ -161,6 +161,7 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
                 biome(ctx, sp, "wastes", BiomeKeys.NETHER_WASTES);
             });
             if (part("portal")) section("portal", () -> portal(ctx, sp));
+            if (part("portal")) section("smooth", () -> smooth(ctx, sp));
         }
         log("==== SUMMARY");
         for (String s : RESULTS) log(s);
@@ -171,7 +172,7 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
             {{62, 135, 150, 0, 150, 0}, {0, 110, 40, 0, 120, -60}, {-125, 165, -20, 0, 140, -10}},
             {{60, 130, 170, 0, 150, 0}, {45, 150, 45, 0, 145, 0}, {0, 84, 20, 0, 90, 0}},
             {{30, 160, 75, 0, 150, 0}, {-60, 110, 90, 0, 140, 0}, {0, 104, 40, 62, 125, 62}},
-            {{90, 150, 150, 0, 130, 20}, {0, 102, 140, 0, 120, 60}, {0, 105, 16, 0, 98, -16}}};
+            {{90, 150, 150, 0, 130, 20}, {0, 102, 138, 0, 118, 60}, {0, 105, 16, 0, 98, -16}}};
 
     private static void mega(ClientGameTestContext ctx, TestSingleplayerContext sp, Sites.Site s) {
         String base = "1" + s.type() + "_" + Mega.NAMES[s.type()].toLowerCase().replace(' ', '_');
@@ -245,6 +246,24 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
                 return glass + " window blocks, " + spawners + " spawners, " + chests + " chests";
             });
             check(name + " " + n + " got its towers", !has.startsWith("0 "), has);
+            if (name.equals("fortress")) {
+                String dark = sp.getServer().computeOnServer(server -> {
+                    ServerWorld w = nether(server);
+                    int all = 0, ok = 0;
+                    StructureStart start = w.getChunk(b[6] >> 4, b[7] >> 4).getStructureStart(w.getRegistryManager().getOrThrow(RegistryKeys.STRUCTURE).get(key));
+                    for (net.minecraft.structure.StructurePiece q : start.getChildren()) {
+                        BlockBox o = q.getBoundingBox();
+                        for (int x = o.getMinX(); x <= o.getMaxX(); x++) for (int z = o.getMinZ(); z <= o.getMaxZ(); z++) for (int y = o.getMinY() + 2; y < o.getMaxY() - 1; y++) {
+                            BlockPos p = new BlockPos(x, y, z);
+                            if (!w.getBlockState(p).isAir() || !w.getBlockState(p.up()).isAir() || !w.getBlockState(p.down()).isOf(Blocks.NETHER_BRICKS)) continue;
+                            all++;
+                            if (w.getLightLevel(net.minecraft.world.LightType.BLOCK, p) <= 7) ok++;
+                        }
+                    }
+                    return ok * 100 / Math.max(1, all) + "% of " + all + " floor blocks";
+                });
+                check(name + " " + n + " is dark enough for wither skeletons", Integer.parseInt(dark.split("%")[0]) >= 60, dark);
+            }
         }
     }
 
@@ -269,6 +288,42 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
         Vec3d e = Vec3d.ofCenter(eye);
         view(ctx, sp, "3_" + name + "_a", e, e.add(100, -22, 30));
         view(ctx, sp, "3_" + name + "_b", e, e.add(-60, -10, -90));
+    }
+
+    /** Stands still with mobs on: does the picture ever finish, does the server keep up, do lava falls hold? */
+    private static void smooth(ClientGameTestContext ctx, TestSingleplayerContext sp) {
+        ctx.runOnClient(mc -> mc.options.getViewDistance().setValue(8));
+        sp.getServer().runCommand("gamerule minecraft:spawn_mobs true");
+        int calm = -1;
+        for (int i = 0; i <= 60 && calm < 0; i++) {
+            String line = ctx.computeOnClient(mc -> mc.worldRenderer.getChunksDebugString() + " complete=" + mc.worldRenderer.isTerrainRenderComplete());
+            if (i % 5 == 0) log("drawing after " + i * 100 + " ticks: " + line);
+            if (line.endsWith("true")) calm = i * 100;
+            else ctx.waitTicks(100);
+        }
+        check("the picture finishes drawing", calm >= 0, calm + " ticks");
+        waitServer(ctx, sp, 300);
+        double ms = sp.getServer().computeOnServer(MinecraftServer::getAverageNanosPerTick) / 1e6;
+        check("server tick time", ms < 25, String.format("%.1f ms", ms));
+        String lava = sp.getServer().computeOnServer(server -> {
+            ServerWorld w = nether(server);
+            int falls = 0, cut = 0;
+            BlockPos.Mutable p = new BlockPos.Mutable();
+            for (int x = -112; x < 112; x++) for (int z = -112; z < 112; z++) for (int y = 33; y < 240; y++) {
+                if (!w.getBlockState(p.set(x, y, z)).isOf(Blocks.LAVA)) continue;
+                falls++;
+                if (w.getBlockState(p.set(x, y - 1, z)).isAir()) cut++;
+            }
+            return cut + " open ends in " + falls + " blocks of lava above the ocean";
+        });
+        check("lava falls reach the ground", Integer.parseInt(lava.split(" ")[0]) < 60, lava);
+        int mobs = sp.getServer().computeOnServer(server -> {
+            int m = 0;
+            for (var e : nether(server).iterateEntities()) if (e instanceof net.minecraft.entity.mob.MobEntity) m++;
+            return m;
+        });
+        check("mobs spawn", mobs > 0, mobs + " mobs");
+        view(ctx, sp, "5_same_view_later", new Vec3d(8, 120, 8), new Vec3d(200, 100, 200));
     }
 
     /** Goes through a real portal and checks where it puts you. */
