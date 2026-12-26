@@ -7,6 +7,7 @@ import it.unimi.dsi.fastutil.longs.LongOpenHashSet;
 import it.unimi.dsi.fastutil.longs.LongSet;
 import net.fabricmc.fabric.api.entity.event.v1.ServerEntityWorldChangeEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.minecraft.block.Blocks;
 import net.minecraft.server.MinecraftServer;
@@ -28,8 +29,11 @@ import java.nio.file.Path;
 import java.nio.file.SimpleFileVisitor;
 import java.nio.file.StandardCopyOption;
 import java.nio.file.attribute.BasicFileAttributes;
+import java.util.HashMap;
 import java.util.HashSet;
+import java.util.Map;
 import java.util.Set;
+import java.util.UUID;
 
 /** Makes the explored part of the Nether new, the next time the world is opened. */
 public final class Renewal {
@@ -55,6 +59,8 @@ public final class Renewal {
     private static State state = new State();
     private static LongSet warmUp = new LongOpenHashSet();
     private static boolean hinted;
+    /** Players to bring out of the changed Nether, and the tick to do it at. */
+    private static final Map<UUID, Integer> MOVE = new HashMap<>();
 
     public static void init() {
         ServerLifecycleEvents.SERVER_STARTING.register(Renewal::beforeWorldsOpen);
@@ -63,7 +69,9 @@ public final class Renewal {
             Kept.clear();
             state = new State();
             hinted = false;
+            MOVE.clear();
         });
+        ServerTickEvents.END_SERVER_TICK.register(Renewal::moveOut);
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> joined(server, handler.player));
         ServerEntityWorldChangeEvents.AFTER_PLAYER_CHANGE_WORLD.register((player, from, to) -> hint(player));
     }
@@ -215,10 +223,8 @@ public final class Renewal {
             state.news = "";
         }
         if (state.backup > 0 && state.seen.add(player.getUuidAsString())) {
-            if (player.getEntityWorld().getRegistryKey() == World.NETHER && !Kept.has(player.getBlockPos())) {
-                player.teleportTo(player.getRespawnTarget(true, TeleportTarget.NO_OP));
-                player.sendMessage(Text.literal("The Nether changed around you, so you are back at your spawn point.").formatted(Formatting.GOLD), false);
-            }
+            // not right now: the game is still busy putting the player into the world
+            if (player.getEntityWorld().getRegistryKey() == World.NETHER && !Kept.has(player.getBlockPos())) MOVE.put(player.getUuid(), server.getTicks() + 5);
         }
         if (state.backup > 0) try {
             save(server);
@@ -226,6 +232,19 @@ public final class Renewal {
             NetherAscended.LOGGER.error("Nether Ascended: could not write state.json", e);
         }
         hint(player);
+    }
+
+    private static void moveOut(MinecraftServer server) {
+        if (MOVE.isEmpty()) return;
+        MOVE.entrySet().removeIf(e -> {
+            if (server.getTicks() < e.getValue()) return false;
+            ServerPlayerEntity player = server.getPlayerManager().getPlayer(e.getKey());
+            if (player != null && player.getEntityWorld().getRegistryKey() == World.NETHER) {
+                player.teleportTo(player.getRespawnTarget(true, TeleportTarget.NO_OP));
+                player.sendMessage(Text.literal("The Nether changed around you, so you are back at your spawn point.").formatted(Formatting.GOLD), false);
+            }
+            return true;
+        });
     }
 
     /** Tells people whose Nether is still the old one about the command. Once per session. */

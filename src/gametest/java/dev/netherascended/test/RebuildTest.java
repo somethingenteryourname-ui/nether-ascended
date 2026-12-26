@@ -10,6 +10,7 @@ import net.minecraft.block.entity.ChestBlockEntity;
 import net.minecraft.entity.decoration.ItemFrameEntity;
 import net.minecraft.entity.passive.StriderEntity;
 import net.minecraft.item.Items;
+import net.minecraft.registry.tag.BlockTags;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Box;
@@ -49,7 +50,7 @@ final class RebuildTest {
         try (TestSingleplayerContext sp = save.open()) {
             sp.getServer().runCommand("gamemode spectator @a");
             view(ctx, sp, "6_before", eye, base);
-            state(sp, "before", false);
+            state(ctx, sp, "before", false);
             sp.getServer().runCommand("netherascended rebuild");
             sp.getServer().runCommand("netherascended rebuild confirm");
             waitServer(ctx, sp, 20);
@@ -58,25 +59,47 @@ final class RebuildTest {
             waitServer(ctx, sp, 40);
             String where = sp.getServer().computeOnServer(s -> player(s).getEntityWorld().getRegistryKey().getValue().toString());
             check("a player who stood in the old Nether is moved out", where.equals("minecraft:overworld"), where);
-            state(sp, "after", true);
+            state(ctx, sp, "after", true);
             view(ctx, sp, "6_after", eye, base);
+            String odd = ctx.computeOnClient(mc -> {
+                int n = 0;
+                StringBuilder what = new StringBuilder();
+                BlockPos c = mc.player.getBlockPos();
+                for (BlockPos p : BlockPos.iterate(c.getX() - 90, 1, c.getZ() - 90, c.getX() + 90, 254, c.getZ() + 90)) {
+                    var b = mc.world.getBlockState(p);
+                    if (!b.isIn(BlockTags.LEAVES) && !b.isOf(Blocks.WATER) && !b.isOf(Blocks.GRASS_BLOCK) && !b.isOf(Blocks.STONE)) continue;
+                    if (n++ < 5) what.append(b).append(" at ").append(p.toShortString()).append("; ");
+                }
+                return n + " " + what;
+            });
+            check("nothing from the overworld in the Nether", odd.startsWith("0 "), odd);
+            String worlds = sp.getServer().computeOnServer(s -> {
+                int n = 0;
+                for (ServerWorld w : s.getWorlds()) n += w.getPlayers().size();
+                return n + "";
+            });
+            check("the player is in one world only", worlds.equals("1"), worlds);
             view(ctx, sp, "6_after_inside", new Vec3d(48.5, 73, 42), new Vec3d(43, 72, 47));
             view(ctx, sp, "6_after_roof_build", new Vec3d(120, 140, -30), new Vec3d(95, 128, -55));
             Sites.Site site = FindCommand.nearest(0, 0).get(0);
             mega(ctx, sp, site);
             waitServer(ctx, sp, 100);
-            state(sp, "later", true);
+            state(ctx, sp, "later", true);
+        }
+        try (TestSingleplayerContext sp = save.open()) {
+            waitServer(ctx, sp, 40);
+            state(ctx, sp, "after saving and loading", true);
             sp.getServer().runCommand("netherascended undo confirm");
             waitServer(ctx, sp, 20);
         }
         try (TestSingleplayerContext sp = save.open()) {
             waitServer(ctx, sp, 40);
-            state(sp, "after undo", false);
+            state(ctx, sp, "after undo", false);
             view(ctx, sp, "6_undone", eye, base);
         }
     }
 
-    private static void state(TestSingleplayerContext sp, String when, boolean rebuilt) {
+    private static void state(ClientGameTestContext ctx, TestSingleplayerContext sp, String when, boolean rebuilt) {
         String r = sp.getServer().computeOnServer(s -> {
             ServerWorld w = nether(s);
             for (int x = 1; x <= 4; x++) for (int z = 1; z <= 4; z++) w.getChunk(x, z);
@@ -107,12 +130,8 @@ final class RebuildTest {
         // entities load a moment after their chunk
         sp.getServer().runCommand("execute in minecraft:the_nether run forceload add 40 40 50 50");
         String e = "";
-        for (int i = 0; i < 60; i++) {
-            try {
-                Thread.sleep(250);
-            } catch (InterruptedException x) {
-                break;
-            }
+        for (int i = 0; i < 100; i++) {
+            ctx.waitTicks(20);
             e = sp.getServer().computeOnServer(s -> {
                 Box b = new Box(30, 60, 30, 60, 90, 60);
                 return nether(s).getEntitiesByClass(ItemFrameEntity.class, b, f -> f.getHeldItemStack().isOf(Items.CLOCK)).size() + " item frames, "
