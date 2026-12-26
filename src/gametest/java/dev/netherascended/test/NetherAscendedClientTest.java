@@ -49,21 +49,21 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
         return PART == null || PART.isEmpty() || PART.equals(name);
     }
 
-    private interface Step {
+    interface Step {
         void run() throws Throwable;
     }
 
-    private static void log(String s) {
+    static void log(String s) {
         System.out.println("NETHERTEST " + s);
     }
 
-    private static void check(String name, boolean ok, String details) {
+    static void check(String name, boolean ok, String details) {
         String line = (ok ? "CHECK PASS " : "CHECK FAIL ") + name + " :: " + details;
         RESULTS.add(line);
         log(line);
     }
 
-    private static void section(String name, Step step) {
+    static void section(String name, Step step) {
         long t = System.nanoTime();
         log("---- " + name);
         try {
@@ -76,15 +76,15 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
         log("---- " + name + " took " + (System.nanoTime() - t) / 1_000_000_000L + " s");
     }
 
-    private static ServerPlayerEntity player(MinecraftServer server) {
+    static ServerPlayerEntity player(MinecraftServer server) {
         return server.getPlayerManager().getPlayerList().get(0);
     }
 
-    private static ServerWorld nether(MinecraftServer server) {
+    static ServerWorld nether(MinecraftServer server) {
         return server.getWorld(World.NETHER);
     }
 
-    private static void waitServer(ClientGameTestContext ctx, TestSingleplayerContext sp, int n) {
+    static void waitServer(ClientGameTestContext ctx, TestSingleplayerContext sp, int n) {
         int start = sp.getServer().computeOnServer(MinecraftServer::getTicks);
         for (int i = 0; i < 400; i++) {
             ctx.waitTicks(10);
@@ -92,7 +92,7 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
         }
     }
 
-    private static void view(ClientGameTestContext ctx, TestSingleplayerContext sp, String name, Vec3d from, Vec3d to) {
+    static void view(ClientGameTestContext ctx, TestSingleplayerContext sp, String name, Vec3d from, Vec3d to) {
         double dx = to.x - from.x, dy = to.y - from.y, dz = to.z - from.z;
         float yaw = (float) Math.toDegrees(Math.atan2(-dx, dz));
         float pitch = (float) -Math.toDegrees(Math.atan2(dy, Math.sqrt(dx * dx + dz * dz)));
@@ -132,7 +132,8 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
             mc.options.getSimulationDistance().setValue(5);
             mc.options.getMaxFps().setValue(30);
         });
-        try (TestSingleplayerContext sp = ctx.worldBuilder().setUseConsistentSettings(false).adjustSettings(c -> {
+        if (part("rebuild")) section("rebuild an old Nether", () -> RebuildTest.run(ctx));
+        if (!"rebuild".equals(PART)) try (TestSingleplayerContext sp = ctx.worldBuilder().setUseConsistentSettings(false).adjustSettings(c -> {
             c.setSeed("20261226");
             c.setCheatsEnabled(true);
         }).create()) {
@@ -174,7 +175,7 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
             {{30, 160, 75, 0, 150, 0}, {-60, 110, 90, 0, 140, 0}, {0, 104, 40, 62, 125, 62}},
             {{90, 150, 150, 0, 130, 20}, {0, 102, 138, 0, 118, 60}, {0, 105, 16, 0, 98, -16}}};
 
-    private static void mega(ClientGameTestContext ctx, TestSingleplayerContext sp, Sites.Site s) {
+    static void mega(ClientGameTestContext ctx, TestSingleplayerContext sp, Sites.Site s) {
         String base = "1" + s.type() + "_" + Mega.NAMES[s.type()].toLowerCase().replace(' ', '_');
         double[][] looks = LOOKS[s.type()];
         for (int i = 0; i < looks.length; i++) {

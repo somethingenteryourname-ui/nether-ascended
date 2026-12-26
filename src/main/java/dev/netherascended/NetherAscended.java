@@ -2,7 +2,10 @@ package dev.netherascended;
 
 import dev.netherascended.design.Mega;
 import dev.netherascended.design.Sites;
+import dev.netherascended.renew.RenewCommand;
+import dev.netherascended.renew.Renewal;
 import dev.netherascended.world.FindCommand;
+import dev.netherascended.world.KeptFeature;
 import dev.netherascended.world.MegaFeature;
 import dev.netherascended.world.RockDensity;
 import dev.netherascended.world.SkinFeature;
@@ -43,7 +46,11 @@ public final class NetherAscended implements ModInitializer {
         // towers and mega islands go on last
         feature("strongholds", new StrongholdFeature(DefaultFeatureConfig.CODEC), GenerationStep.Feature.TOP_LAYER_MODIFICATION);
         feature("mega", new MegaFeature(DefaultFeatureConfig.CODEC), GenerationStep.Feature.TOP_LAYER_MODIFICATION);
+        // named so that it sorts last: bases from the old Nether win over everything
+        feature("zz_kept", new KeptFeature(DefaultFeatureConfig.CODEC), GenerationStep.Feature.TOP_LAYER_MODIFICATION);
         FindCommand.init();
+        RenewCommand.init();
+        Renewal.init();
         ServerLifecycleEvents.SERVER_STARTING.register(server -> {
             Sites.useSeed(server.getSaveProperties().getGeneratorOptions().getSeed());
             Thread t = new Thread(() -> {

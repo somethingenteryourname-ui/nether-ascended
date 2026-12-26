@@ -23,6 +23,15 @@ One mega island is always close to the middle of the Nether. Type `/netherascend
 
 ## Worlds you already play in
 
-Only parts of the Nether that nobody has visited yet are new. Places you explored stay as they are, so there is a visible wall where old meets new. Back up the world first.
+Places in the Nether that nobody has visited yet are new by themselves. To make the parts you already explored new too:
 
-To get a completely new Nether, close the world and delete its `DIM-1` folder. That also deletes everything you built in the Nether.
+1. Type `/netherascended rebuild confirm`. The owner of a single player world can do this with cheats off. On a server you need to be an operator.
+2. Save and quit, then open the world again. The first loading takes longer.
+
+- **Your builds stay:** everything within about 8 blocks of a block you placed comes back exactly as it was, with chests, item frames and named animals. Tunnels and holes that you only dug are gone.
+- A portal that stands alone is removed. The game makes a new one when you walk through the other side.
+- A full copy of the old Nether is saved in the world folder first, in `nether-ascended`. `/netherascended undo` brings it back.
+- `/netherascended rebuild everything confirm` keeps nothing.
+- `/netherascended cancel` stops a rebuild that has not happened yet.
+
+Make your own backup of the world too, before you try it.
