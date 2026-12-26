@@ -9,7 +9,8 @@ import static dev.netherascended.design.Shapes.*;
 /**
  * What the mod builds onto the game's own fortresses and bastions. The rooms,
  * paths, spawners and chests stay as they are; this adds towers, roofs, arches
- * and walls around and above them.
+ * and walls around and above them. Lamps near the paths are soul lanterns and
+ * windows start high up, so it stays dark enough for wither skeletons.
  */
 public final class Strongholds {
     /** Kinds of fortress rooms. */
@@ -128,7 +129,7 @@ public final class Strongholds {
                 for (int y = r.y0 + 1; y <= r.y0 + 11; y++) set(ax, l, y, w, y == r.y0 + 8 ? B.CHNBRICK : B.NBRICK);
                 for (int y = r.y0; y <= r.y0 + 6; y++) set(ax, l, y, w + out, y == r.y0 ? B.NBFENCE : brick(l, y, w));
                 set(ax, l, r.y0 + 7, w + out, B.NBFENCE);
-                set(ax, l, r.y0 + 8, w + out, B.LANTERN_S);
+                set(ax, l, r.y0 + 8, w + out, B.SLANTERN_S);
             }
             // the rib
             double wm = (w0 + w1) / 2.0, hw = (w1 - w0) / 2.0 + 1;
@@ -142,7 +143,7 @@ public final class Strongholds {
             if (k == 0) {
                 set(ax, l, r.y0 + 15, wc, B.CHAIN);
                 set(ax, l, r.y0 + 14, wc, B.CHAIN);
-                set(ax, l, r.y0 + 13, wc, B.LANTERN);
+                set(ax, l, r.y0 + 13, wc, B.SLANTERN);
             }
         }
         // a lamp under the middle of the arch
@@ -157,8 +158,8 @@ public final class Strongholds {
         Arch.prism(store, cx, cz, r, y0, top, (x, y, z) -> {
             double d = Arch.oct(x - cx, z - cz);
             int v = y - y0;
-            if (v % 11 == 10) return d > r - 0.9 && Math.floorMod(x + z, 3) == 0 ? B.SHROOM : B.CHNBRICK;
-            boolean slit = (Math.abs(x - cx) < 0.6 || Math.abs(z - cz) < 0.6) && v % 11 >= 4 && v % 11 <= 7;
+            if (v % 11 == 10) return v > 20 && d > r - 0.9 && Math.floorMod(x + z, 3) == 0 ? B.SHROOM : B.CHNBRICK;
+            boolean slit = (Math.abs(x - cx) < 0.6 || Math.abs(z - cz) < 0.6) && v > 13 && v % 11 >= 4 && v % 11 <= 7;
             if (slit) return d > r - 0.9 ? B.OGLASS : d > r - 1.9 ? B.SHROOM : B.NBRICK;
             return brick(x, y, z);
         });
@@ -301,7 +302,7 @@ public final class Strongholds {
             int x = r.x0 + Math.floorMod(hash(k, 1, r.x0, seed), r.x1 - r.x0 + 1), z = r.z0 + Math.floorMod(hash(k, 2, r.z0, seed), r.z1 - r.z0 + 1);
             int len = 5 + Math.floorMod(hash(k, 3, r.z0, seed), 9);
             for (int y = 0; y < len; y++) store.set(x, r.y0 - y, z, B.CHAIN);
-            store.set(x, r.y0 - len, z, k % 2 == 0 ? B.LANTERN : B.CHAIN);
+            store.set(x, r.y0 - len, z, k % 2 == 0 ? B.SLANTERN : B.CHAIN);
         }
     }
 

@@ -42,6 +42,13 @@ import java.util.Set;
 public class NetherAscendedClientTest implements FabricClientGameTest {
     private static final List<String> RESULTS = new ArrayList<>();
 
+    /** One part per test machine, or everything when run by hand. */
+    private static final String PART = System.getenv("NETHER_PART");
+
+    private static boolean part(String name) {
+        return PART == null || PART.isEmpty() || PART.equals(name);
+    }
+
     private interface Step {
         void run() throws Throwable;
     }
@@ -99,7 +106,7 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
         });
         ctx.waitTicks(40);
         try {
-            sp.getClientWorld().waitForChunksRender(2400);
+            sp.getClientWorld().waitForChunksRender(1200);
         } catch (Throwable e) {
             log("chunks still drawing for " + name);
         }
@@ -121,7 +128,7 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
     @Override
     public void runTest(ClientGameTestContext ctx) {
         ctx.runOnClient(mc -> {
-            mc.options.getViewDistance().setValue(12);
+            mc.options.getViewDistance().setValue(10);
             mc.options.getSimulationDistance().setValue(5);
             mc.options.getMaxFps().setValue(30);
         });
@@ -133,7 +140,7 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
             sp.getServer().runCommand("gamerule minecraft:spawn_mobs false");
             ctx.runOnClient(mc -> mc.options.hudHidden = true);
             section("command", () -> sp.getServer().runCommand("netherascended"));
-            section("first look", () -> {
+            if (part("portal")) section("first look", () -> {
                 view(ctx, sp, "01_near_origin", new Vec3d(8, 120, 8), new Vec3d(200, 100, 200));
                 String t = sp.getServer().computeOnServer(s -> {
                     long t0 = System.nanoTime();
@@ -143,26 +150,26 @@ public class NetherAscendedClientTest implements FabricClientGameTest {
                 check("chunk speed", Integer.parseInt(t) < 400, t + " ms per chunk");
             });
             List<Sites.Site> sites = FindCommand.nearest(0, 0);
-            for (Sites.Site s : sites) section(Mega.NAMES[s.type()], () -> mega(ctx, sp, s));
-            section("fortress", () -> structure(ctx, sp, "fortress", StructureKeys.FORTRESS));
-            section("bastion", () -> structure(ctx, sp, "bastion", StructureKeys.BASTION_REMNANT));
-            section("biomes", () -> {
+            for (Sites.Site s : sites) if (part("mega" + s.type())) section(Mega.NAMES[s.type()], () -> mega(ctx, sp, s));
+            if (part("fortress")) section("fortress", () -> structure(ctx, sp, "fortress", StructureKeys.FORTRESS));
+            if (part("bastion")) section("bastion", () -> structure(ctx, sp, "bastion", StructureKeys.BASTION_REMNANT));
+            if (part("biomes")) section("biomes", () -> {
                 biome(ctx, sp, "crimson", BiomeKeys.CRIMSON_FOREST);
                 biome(ctx, sp, "warped", BiomeKeys.WARPED_FOREST);
                 biome(ctx, sp, "soul", BiomeKeys.SOUL_SAND_VALLEY);
                 biome(ctx, sp, "basalt", BiomeKeys.BASALT_DELTAS);
                 biome(ctx, sp, "wastes", BiomeKeys.NETHER_WASTES);
             });
-            section("portal", () -> portal(ctx, sp));
+            if (part("portal")) section("portal", () -> portal(ctx, sp));
         }
         log("==== SUMMARY");
         for (String s : RESULTS) log(s);
     }
 
     private static final double[][][] LOOKS = {
-            {{55, 130, 135, 0, 145, -20}, {0, 99, 100, 0, 150, -20}, {-8, 88, 53, 0, 84, 38}},
+            {{55, 130, 135, 0, 145, -20}, {0, 99, 100, 0, 150, -20}, {0, 88, 54, 0, 84, 38}},
             {{62, 135, 150, 0, 150, 0}, {0, 110, 40, 0, 120, -60}, {-125, 165, -20, 0, 140, -10}},
-            {{60, 130, 170, 0, 150, 0}, {45, 150, 45, 0, 145, 0}, {0, 86, 40, 0, 90, 0}},
+            {{60, 130, 170, 0, 150, 0}, {45, 150, 45, 0, 145, 0}, {0, 84, 20, 0, 90, 0}},
             {{30, 160, 75, 0, 150, 0}, {-60, 110, 90, 0, 140, 0}, {0, 104, 40, 62, 125, 62}},
             {{90, 150, 150, 0, 130, 20}, {0, 102, 140, 0, 120, 60}, {0, 105, 16, 0, 98, -16}}};
 

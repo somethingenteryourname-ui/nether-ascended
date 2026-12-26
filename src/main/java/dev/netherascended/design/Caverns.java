@@ -51,7 +51,7 @@ public final class Caverns {
         c.open = 1 - smooth(Sites.CLEAR, Sites.CLEAR_END, far + 14 * n2(x / 31.0, z / 31.0, s + 1));
 
         // land and lava ocean
-        double cont = fbm2(x / 210.0, z / 210.0, s + 10, 4) + 0.05;
+        double cont = fbm2(x / 210.0, z / 210.0, s + 10, 4) + 0.09;
         double bed = 15 + 7 * fbm2(x / 40.0, z / 40.0, s + 11, 2);
         double rise = smooth(-0.06, 0.05, cont);
         double hill = ridged(x / 120.0, z / 120.0, s + 12, 3);
@@ -101,7 +101,7 @@ public final class Caverns {
             hills = lerp(0.6, hills, terrace(hills, 7, 0.4));
             c.top[c.isles] = y + hills + 2 * n2(x / 14.0, z / 14.0, seed + 9);
             c.bottom[c.isles] = y - 4 - body * r * 0.72 - 16 * cone(x, z, 21, seed + 10) * smooth(1, 0.7, n) - 5 * n2(x / 11.0, z / 11.0, seed + 11);
-            c.side[c.isles] = e - d - 60 * c.open;
+            c.side[c.isles] = e - d - 400 * c.open;
             c.isles++;
             kept++;
         }

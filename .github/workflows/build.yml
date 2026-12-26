@@ -8,29 +8,26 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: build
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Set up Java 21
-        uses: actions/setup-java@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 21
-
-      - name: Set up Gradle 9.2.0
-        uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "9.2.0"
-
       - name: Build
         run: |
           set -o pipefail
           gradle build --stacktrace 2>&1 | tee build.log
-
       - name: Upload jar
         uses: actions/upload-artifact@v4
         with:
@@ -38,41 +35,67 @@ jobs:
           path: |
             build/libs/*.jar
             !build/libs/*-sources.jar
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: log-build
+          path: build.log
 
-      - name: In-game test with screenshots (headless)
-        id: gametest
-        continue-on-error: true
+  # plays the mod in the real game and takes pictures, in parts so it does not take an hour
+  play:
+    needs: build
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [mega0, mega1, mega2, mega3, mega4, fortress, bastion, biomes, portal]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "9.2.0"
+      - name: Play
+        env:
+          NETHER_PART: ${{ matrix.part }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb mesa-utils > /dev/null
-          set +e
-          # the test teleports a lot; Fabric's packet lockstep check trips on that, so turn it off
           export JAVA_TOOL_OPTIONS="-Dfabric.client.gametest.disableNetworkSynchronizer=true"
-          for attempt in 1 2 3; do
-            timeout 3300 xvfb-run -a -s "-screen 0 1280x720x24" gradle runClientGameTest --stacktrace > gametest-full.log 2>&1
-            status=$?
-            if grep -q "Timeout loading world" gametest-full.log; then
-              echo "attempt $attempt: the world took too long to load on this machine, trying again"
-              continue
-            fi
-            break
-          done
-          tail -800 gametest-full.log > gametest.log
-          exit $status
-
-      - name: Publish build log, jar, test results and screenshots to the build-log branch
+          mkdir -p out
+          timeout 2700 xvfb-run -a -s "-screen 0 1280x720x24" gradle runClientGameTest --stacktrace > full.log 2>&1 || true
+          tail -300 full.log > out/tail-${{ matrix.part }}.log
+          grep -h "NETHERTEST" full.log > out/results-${{ matrix.part }}.txt || true
+          find . -path '*screenshots*' -name '*.png' -exec cp {} out/ \; || true
+          find . -path '*crash-reports*' -name '*.txt' -exec cp {} out/ \; || true
+          ! grep -q "CHECK FAIL" out/results-${{ matrix.part }}.txt
+      - name: Upload results
         if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: log-${{ matrix.part }}
+          path: out
+
+  publish-log:
+    needs: [build, play]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: all
+          merge-multiple: true
+      - name: Publish logs, pictures and the jar to the build-log branch
         run: |
-          mkdir -p /tmp/logrepo && cd /tmp/logrepo
+          cd all
+          cat results-*.txt 2>/dev/null | grep CHECK | sort -u > summary.txt || true
+          echo "${{ github.sha }}" > status.txt
           git init -q && git checkout -q -b build-log
           git config user.name "build-bot" && git config user.email "build-bot@users.noreply.github.com"
-          cp "$GITHUB_WORKSPACE/build.log" . 2>/dev/null || echo "no log" > build.log
-          cp "$GITHUB_WORKSPACE/gametest.log" . 2>/dev/null || true
-          echo "${{ github.sha }} ${{ job.status }}" > status.txt
-          mkdir -p jar && cp "$GITHUB_WORKSPACE"/build/libs/*.jar jar/ 2>/dev/null || true
-          rm -f jar/*-sources.jar
-          mkdir -p shots && find "$GITHUB_WORKSPACE" -path '*screenshots*' -name '*.png' -exec cp {} shots/ \; 2>/dev/null || true
-          find "$GITHUB_WORKSPACE" -name 'latest.log' -path '*clientGameTest*' -exec cp {} game-latest.log \; 2>/dev/null || true
-          grep -h "NETHERTEST" game-latest.log > test-results.txt 2>/dev/null || true
-          find "$GITHUB_WORKSPACE" -path '*crash-reports*' -name '*.txt' -exec cp {} . \; 2>/dev/null || true
           git add -A && git commit -qm "build log for ${{ github.sha }}"
           git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" build-log

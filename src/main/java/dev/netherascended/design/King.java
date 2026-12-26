@@ -310,7 +310,7 @@ final class King {
         box(s, -12, f, 35, 12, f + 8, 55, B.AIR);
         for (int z = 35; z <= 55; z++) for (int x = -12; x <= 12; x++) s.set(x, f - 1, z, (x + z & 3) == 0 ? B.GILDED : B.POLBLACK);
         for (int x : new int[]{-8, 8}) for (int z : new int[]{39, 45, 51}) {
-            box(s, x - 1, f, z - 1, x + 1, f + 8, z + 1, (a, b, c) -> b == f + 4 ? B.GILDED : B.PBASALT);
+            box(s, x - 1, f, z - 1, x + 1, f + 8, z + 1, (a, b, c) -> b == f + 4 ? B.SHROOM : B.PBASALT);
             Arch.lamp(s, x / 2, f + 8, z, 3, B.LANTERN);
         }
         // sarcophagus with loot around it
