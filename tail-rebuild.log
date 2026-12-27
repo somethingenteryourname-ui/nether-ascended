@@ -1,0 +1,300 @@
+[00:26:30] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:26:30] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:30] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:30] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:26:30] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:30] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:30] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:30] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:30] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:30] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:30] [Server thread/INFO] (Minecraft) Preparing spawn area: 29%
+[00:26:30] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:30] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Server thread/INFO] (Minecraft) Preparing spawn area: 38%
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Server thread/INFO] (Minecraft) Preparing spawn area: 61%
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:31] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:32] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:32] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:32] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:32] [Server thread/INFO] (Minecraft) Time elapsed: 5904 ms
+[00:26:32] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:32] [Server thread/INFO] (Minecraft) Player0[local:E:e835dc78] logged in with entity id 178 at (75.0, 86.38, 80.0)
+[00:26:32] [Server thread/INFO] (Minecraft) Player0 joined the game
+[00:26:32] [Server thread/INFO] (Minecraft) Changing simulation distance to 5, from 0
+[00:26:32] [Render thread/INFO] (Minecraft) [System] [CHAT] The Nether has been rebuilt: 3364 old chunks are new now, and your builds in 10 chunks were kept.
+[00:26:32] [Render thread/INFO] (Minecraft) [System] [CHAT] If you want the old one back: /netherascended undo
+[00:26:32] [Render thread/INFO] (Minecraft) Loaded 29 advancements
+[00:26:32] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@7daec484
+[00:26:32] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[00:26:32] [Render thread/INFO] (Minecraft) [System] [CHAT] The Nether changed around you, so you are back at your spawn point.
+[00:26:34] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS a player who stood in the old Nether is moved out :: minecraft:overworld
+[00:26:52] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST after: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:26:52] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:26:52] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new after :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:26:52] [Server thread/INFO] (Minecraft) Marked 4 chunks in minecraft:the_nether from [2, 2] to [3, 3] to be force loaded
+[00:26:53] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after :: 1 item frames, 1 named striders
+[00:26:53] [Server thread/INFO] (Minecraft) Unmarked all force loaded chunks in minecraft:the_nether
+[00:27:04] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 20579ms or 411 ticks behind
+[00:27:29] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 9899ms or 197 ticks behind
+[00:27:54] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 9719ms or 194 ticks behind
+[00:28:19] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 10229ms or 204 ticks behind
+[00:28:31] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 6_after
+[00:28:32] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 6_after after 98693 ms
+[00:28:32] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS nothing from the overworld in the Nether :: 0 
+[00:28:32] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the player is in one world only :: 1
+[00:28:43] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 9216ms or 184 ticks behind
+[00:29:07] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 8311ms or 166 ticks behind
+[00:29:30] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 8599ms or 171 ticks behind
+[00:29:54] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 8684ms or 173 ticks behind
+[00:30:10] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 6_after_inside
+[00:30:11] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 6_after_inside after 98397 ms
+[00:30:11] [Render thread/WARN] (Minecraft) Received passengers for unknown entity
+[00:30:11] [Render thread/WARN] (Minecraft) Received passengers for unknown entity
+[00:30:17] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 7933ms or 158 ticks behind
+[00:30:46] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 13974ms or 279 ticks behind
+[00:31:13] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 12507ms or 250 ticks behind
+[00:31:42] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 14032ms or 280 ticks behind
+[00:32:06] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 6_after_roof_build
+[00:32:07] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 6_after_roof_build after 116158 ms
+[00:32:09] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 12030ms or 240 ticks behind
+[00:32:28] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 2003ms or 40 ticks behind
+[00:32:46] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 2657ms or 53 ticks behind
+[00:33:04] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 2904ms or 58 ticks behind
+[00:33:19] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 13_the_worldforge_1
+[00:33:20] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 13_the_worldforge_1 after 72766 ms
+[00:33:20] [Render thread/WARN] (Minecraft) Received passengers for unknown entity
+[00:33:22] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 2928ms or 58 ticks behind
+[00:33:45] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 8741ms or 174 ticks behind
+[00:34:16] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 15063ms or 301 ticks behind
+[00:34:46] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 15081ms or 301 ticks behind
+[00:35:16] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 15053ms or 301 ticks behind
+[00:35:16] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 13_the_worldforge_2
+[00:35:17] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 13_the_worldforge_2 after 117552 ms
+[00:35:17] [Render thread/WARN] (Minecraft) Received passengers for unknown entity
+[00:35:46] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 15153ms or 303 ticks behind
+[00:36:16] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 15031ms or 300 ticks behind
+[00:36:46] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 15055ms or 301 ticks behind
+[00:37:16] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 15029ms or 300 ticks behind
+[00:37:21] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 13_the_worldforge_3
+[00:37:22] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 13_the_worldforge_3 after 125298 ms
+[00:37:23] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Worldforge matches the drawing :: 682179 0 chests 2/2 spawners 0 
+[00:37:33] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST later: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:37:33] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there later :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:37:33] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new later :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:37:33] [Server thread/INFO] (Minecraft) Marked 4 chunks in minecraft:the_nether from [2, 2] to [3, 3] to be force loaded
+[00:37:35] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal later :: 1 item frames, 1 named striders
+[00:37:35] [Server thread/INFO] (Minecraft) Unmarked all force loaded chunks in minecraft:the_nether
+[00:37:35] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[00:37:35] [Server thread/INFO] (Minecraft) Player0 left the game
+[00:37:35] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[00:37:35] [Server thread/INFO] (Minecraft) Stopping server
+[00:37:35] [Server thread/INFO] (Minecraft) Saving players
+[00:37:35] [Server thread/INFO] (Minecraft) Saving worlds
+[00:37:35] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[00:37:35] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[00:37:35] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[00:37:36] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (New World): All chunks are saved
+[00:37:36] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[00:37:36] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[00:37:36] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage: All dimensions are saved
+[00:37:37] [Render thread/INFO] (Minecraft) Loaded 1470 recipes
+[00:37:37] [Render thread/INFO] (Minecraft) Loaded 1584 advancements
+[00:37:37] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.MessageScreen@249126da
+[00:37:37] [Render thread/INFO] (BiomeModificationImpl) Applied 20 biome modifications to 5 of 65 new biomes in 1.094 ms
+[00:37:37] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 1.21.11
+[00:37:37] [Server thread/INFO] (Minecraft) Generating keypair
+[00:37:37] [nether-ascended-design/INFO] (Nether Ascended) Nether Ascended: the mega islands are drawn (0 ms)
+[00:37:37] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[00:37:37] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:37] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:38] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:38] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:38] [Server thread/INFO] (Minecraft) Loading 49 chunks for player spawn...
+[00:37:38] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:38] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:38] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:38] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:38] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:38] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:38] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:38] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:39] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:39] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:39] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:39] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:39] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:39] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:39] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:39] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:39] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:40] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:40] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:40] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:40] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:40] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:40] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:40] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:40] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:40] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:40] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:41] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 2028ms or 40 ticks behind
+[00:37:41] [Server thread/INFO] (Minecraft) Time elapsed: 3339 ms
+[00:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:41] [Server thread/INFO] (Minecraft) Player0[local:E:4b499e85] logged in with entity id 708 at (-184.0, 102.38, 224.0)
+[00:37:41] [Server thread/INFO] (Minecraft) Player0 joined the game
+[00:37:41] [Server thread/INFO] (Minecraft) Changing simulation distance to 5, from 0
+[00:37:41] [Render thread/INFO] (Minecraft) Loaded 29 advancements
+[00:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@2c83d91b
+[00:37:41] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[00:37:46] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST after saving and loading: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:37:46] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after saving and loading :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:37:46] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new after saving and loading :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:37:46] [Server thread/INFO] (Minecraft) Marked 4 chunks in minecraft:the_nether from [2, 2] to [3, 3] to be force loaded
+[00:37:48] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after saving and loading :: 1 item frames, 1 named striders
+[00:37:48] [Server thread/INFO] (Minecraft) Unmarked all force loaded chunks in minecraft:the_nether
+[00:37:48] [Server thread/INFO] (Minecraft) Ready. Now save and quit to the title screen, then open this world again.
+[00:37:48] [Server thread/INFO] (Minecraft) It happens while the world opens, so the first loading takes longer. Changed your mind? /netherascended cancel
+[00:37:48] [Render thread/WARN] (Minecraft) Received passengers for unknown entity
+[00:37:48] [Render thread/WARN] (Minecraft) Received passengers for unknown entity
+[00:37:50] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[00:37:50] [Server thread/INFO] (Minecraft) Player0 left the game
+[00:37:50] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[00:37:50] [Server thread/INFO] (Minecraft) Stopping server
+[00:37:50] [Server thread/INFO] (Minecraft) Saving players
+[00:37:50] [Server thread/INFO] (Minecraft) Saving worlds
+[00:37:50] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[00:37:50] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[00:37:50] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[00:37:51] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (New World): All chunks are saved
+[00:37:51] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[00:37:51] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[00:37:51] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage: All dimensions are saved
+[00:37:52] [Render thread/INFO] (Minecraft) Loaded 1470 recipes
+[00:37:52] [Render thread/INFO] (Minecraft) Loaded 1584 advancements
+[00:37:52] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.MessageScreen@79df6730
+[00:37:52] [Render thread/INFO] (BiomeModificationImpl) Applied 20 biome modifications to 5 of 65 new biomes in 1.959 ms
+[00:37:52] [Server thread/INFO] (Nether Ascended) Nether Ascended: Your old Nether is back. (13 ms)
+[00:37:52] [Server thread/INFO] (Minecraft) Starting integrated minecraft server version 1.21.11
+[00:37:52] [Server thread/INFO] (Minecraft) Generating keypair
+[00:37:52] [nether-ascended-design/INFO] (Nether Ascended) Nether Ascended: the mega islands are drawn (0 ms)
+[00:37:52] [Server thread/INFO] (Minecraft) Loading 0 persistent chunks...
+[00:37:52] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:52] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:52] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:52] [Server thread/INFO] (Minecraft) Loading 49 chunks for player spawn...
+[00:37:52] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:52] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:52] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:52] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:53] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:53] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:53] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:53] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:53] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:53] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:53] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:53] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:53] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:53] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:54] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:54] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:54] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:54] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:54] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:54] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:54] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:54] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:54] [Server thread/INFO] (Minecraft) Preparing spawn area: 16%
+[00:37:54] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:55] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:55] [Server thread/INFO] (Minecraft) Time elapsed: 2716 ms
+[00:37:55] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: null screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:55] [Server thread/INFO] (Minecraft) Player0[local:E:cbae1f80] logged in with entity id 826 at (-184.0, 102.38, 224.0)
+[00:37:55] [Server thread/INFO] (Minecraft) Player0 joined the game
+[00:37:55] [Server thread/INFO] (Minecraft) Changing simulation distance to 5, from 0
+[00:37:55] [Render thread/INFO] (Minecraft) [System] [CHAT] Your old Nether is back.
+[00:37:55] [Render thread/INFO] (Minecraft) [System] [CHAT] This part of the Nether was made before Nether Ascended. Type /netherascended rebuild to make it new and keep your builds.
+[00:37:55] [Render thread/INFO] (Minecraft) Loaded 29 advancements
+[00:37:55] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: net.minecraft.client.gui.screen.world.LevelLoadingScreen@dc53bde
+[00:37:55] [Render thread/INFO] (fabric-client-gametest-api-v1) World loading finished: ClientLevel screen: null
+[00:37:55] [Render thread/INFO] (Minecraft) [System] [CHAT] The Nether changed around you, so you are back at your spawn point.
+[00:37:55] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 2019ms or 40 ticks behind
+[00:37:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST after undo: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:37:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after undo :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:37:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is old after undo :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:37:59] [Server thread/INFO] (Minecraft) Marked 4 chunks in minecraft:the_nether from [2, 2] to [3, 3] to be force loaded
+[00:38:01] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after undo :: 1 item frames, 1 named striders
+[00:38:01] [Server thread/INFO] (Minecraft) Unmarked all force loaded chunks in minecraft:the_nether
+[00:38:26] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 15513ms or 310 ticks behind
+[00:38:57] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 16268ms or 325 ticks behind
+[00:39:28] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 16274ms or 325 ticks behind
+[00:40:00] [Server thread/WARN] (Minecraft) Can't keep up! Is the server overloaded? Running 16397ms or 327 ticks behind
+[00:40:10] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 6_undone
+[00:40:11] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 6_undone after 129739 ms
+[00:40:11] [Server thread/INFO] (Minecraft) Player0 lost connection: Disconnected
+[00:40:11] [Server thread/INFO] (Minecraft) Player0 left the game
+[00:40:11] [Server thread/INFO] (Minecraft) Stopping singleplayer server as player logged out
+[00:40:11] [Server thread/INFO] (Minecraft) Stopping server
+[00:40:11] [Server thread/INFO] (Minecraft) Saving players
+[00:40:11] [Server thread/INFO] (Minecraft) Saving worlds
+[00:40:11] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[00:40:11] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[00:40:11] [Server thread/INFO] (Minecraft) Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[00:40:12] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (New World): All chunks are saved
+[00:40:12] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[00:40:12] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[00:40:12] [Server thread/INFO] (Minecraft) ThreadedAnvilChunkStorage: All dimensions are saved
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- rebuild an old Nether took 986 s
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ==== SUMMARY
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the plain server made a Nether :: /home/runner/work/nether-ascended/nether-ascended/vanilla/world/DIM-1
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there before :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is old before :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal before :: 1 item frames, 1 named striders
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS a player who stood in the old Nether is moved out :: minecraft:overworld
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new after :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after :: 1 item frames, 1 named striders
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS nothing from the overworld in the Nether :: 0 
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the player is in one world only :: 1
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Worldforge matches the drawing :: 682179 0 chests 2/2 spawners 0 
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there later :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new later :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal later :: 1 item frames, 1 named striders
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after saving and loading :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new after saving and loading :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after saving and loading :: 1 item frames, 1 named striders
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after undo :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is old after undo :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after undo :: 1 item frames, 1 named striders
+[00:40:12] [Render thread/ERROR] (Minecraft) ########## GL ERROR ##########
+[00:40:12] [Render thread/ERROR] (Minecraft) @ Render
+[00:40:12] [Render thread/ERROR] (Minecraft) 65547: X11: Standard cursor shape unavailable
+[00:40:12] [Render thread/INFO] (Minecraft) Stopping!
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798330994400.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/nether-ascended/nether-ascended/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 17m 1s
+11 actionable tasks: 10 executed, 1 up-to-date

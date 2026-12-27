@@ -1,0 +1,29 @@
+[00:20:41] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command
+[00:20:41] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command took 0 s
+[00:20:41] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- fortress
+[00:20:42] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 found :: [132, 48, -103, 354, 76, 69, 248, 24, 148]
+[00:22:17] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 2_fortress_0_a
+[00:22:18] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 2_fortress_0_a after 96133 ms
+[00:23:40] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 2_fortress_0_b
+[00:23:40] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 2_fortress_0_b after 82016 ms
+[00:25:02] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 2_fortress_0_c
+[00:25:03] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 2_fortress_0_c after 82893 ms
+[00:25:03] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 got its towers :: 1807 window blocks, 2 spawners, 7 chests
+[00:25:03] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 is dark enough for wither skeletons :: 96% of 4501 floor blocks
+[00:25:04] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 1 found :: [1108, 48, 974, 1331, 70, 1169, 1224, 1048, 137]
+[00:27:00] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 2_fortress_1_a
+[00:27:02] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 2_fortress_1_a after 117988 ms
+[00:29:15] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 2_fortress_1_b
+[00:29:16] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 2_fortress_1_b after 134434 ms
+[00:31:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 2_fortress_1_c
+[00:31:13] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 2_fortress_1_c after 117321 ms
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 1 got its towers :: 1708 window blocks, 2 spawners, 9 chests
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 1 is dark enough for wither skeletons :: 92% of 5197 floor blocks
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- fortress took 632 s
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ==== SUMMARY
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 found :: [132, 48, -103, 354, 76, 69, 248, 24, 148]
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 got its towers :: 1807 window blocks, 2 spawners, 7 chests
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 is dark enough for wither skeletons :: 96% of 4501 floor blocks
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 1 found :: [1108, 48, 974, 1331, 70, 1169, 1224, 1048, 137]
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 1 got its towers :: 1708 window blocks, 2 spawners, 9 chests
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 1 is dark enough for wither skeletons :: 92% of 5197 floor blocks

@@ -1,0 +1,26 @@
+[00:20:40] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command
+[00:20:40] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command took 0 s
+[00:20:40] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- first look
+[00:22:03] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 01_near_origin
+[00:22:04] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 01_near_origin after 83771 ms
+[00:22:06] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS chunk speed :: 24 ms per chunk
+[00:22:06] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- first look took 85 s
+[00:22:06] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- portal
+[00:22:11] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS portal arrival :: minecraft:the_nether 0, 117, 5 health 20.0
+[00:22:17] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- portal took 11 s
+[00:22:17] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- smooth
+[00:22:17] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST drawing after 0 ticks: C: 745/7056 (s) D: 10, pC: 058, pU: 04, aB: 00 complete=false
+[00:22:27] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the picture finishes drawing :: 200 ticks
+[00:22:42] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS server tick time :: 4.7 ms
+[00:22:42] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS lava falls reach the ground :: 7 open ends in 2862 blocks of lava above the ocean
+[00:22:42] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS mobs spawn :: 82 mobs
+[00:23:45] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 5_same_view_later
+[00:23:46] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 5_same_view_later after 63252 ms
+[00:23:46] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- smooth took 88 s
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ==== SUMMARY
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS chunk speed :: 24 ms per chunk
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS portal arrival :: minecraft:the_nether 0, 117, 5 health 20.0
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the picture finishes drawing :: 200 ticks
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS server tick time :: 4.7 ms
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS lava falls reach the ground :: 7 open ends in 2862 blocks of lava above the ocean
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS mobs spawn :: 82 mobs

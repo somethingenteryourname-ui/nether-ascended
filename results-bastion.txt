@@ -1,0 +1,21 @@
+[00:21:05] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command
+[00:21:05] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command took 0 s
+[00:21:05] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- bastion
+[00:21:07] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 0 found :: [-790, 29, -21, -715, 102, 18, -744, 24, 167]
+[00:23:22] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 2_bastion_0_a
+[00:23:24] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 2_bastion_0_a after 136501 ms
+[00:25:57] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 2_bastion_0_b
+[00:25:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 2_bastion_0_b after 154908 ms
+[00:25:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 0 got its towers :: 1318 window blocks, 1 spawners, 8 chests
+[00:25:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 1 found :: [586, 29, 1371, 661, 102, 1410, 632, 1416, 168]
+[00:28:22] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 2_bastion_1_a
+[00:28:24] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 2_bastion_1_a after 144496 ms
+[00:30:56] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 2_bastion_1_b
+[00:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 2_bastion_1_b after 154045 ms
+[00:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 1 got its towers :: 1278 window blocks, 1 spawners, 6 chests
+[00:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- bastion took 592 s
+[00:31:00] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ==== SUMMARY
+[00:31:00] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 0 found :: [-790, 29, -21, -715, 102, 18, -744, 24, 167]
+[00:31:00] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 0 got its towers :: 1318 window blocks, 1 spawners, 8 chests
+[00:31:00] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 1 found :: [586, 29, 1371, 661, 102, 1410, 632, 1416, 168]
+[00:31:00] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 1 got its towers :: 1278 window blocks, 1 spawners, 6 chests

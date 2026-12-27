@@ -1,0 +1,90 @@
+[00:20:42] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 found :: [132, 48, -103, 354, 76, 69, 248, 24, 148]
+[00:20:54] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome crimson :: BlockPos{x=-600, y=90, z=372}
+[00:21:07] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 0 found :: [-790, 29, -21, -715, 102, 18, -744, 24, 167]
+[00:22:06] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS chunk speed :: 24 ms per chunk
+[00:22:11] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS portal arrival :: minecraft:the_nether 0, 117, 5 health 20.0
+[00:22:27] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the picture finishes drawing :: 200 ticks
+[00:22:42] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS lava falls reach the ground :: 7 open ends in 2862 blocks of lava above the ocean
+[00:22:42] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS mobs spawn :: 82 mobs
+[00:22:42] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS server tick time :: 4.7 ms
+[00:23:46] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the plain server made a Nether :: /home/runner/work/nether-ascended/nether-ascended/vanilla/world/DIM-1
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS chunk speed :: 24 ms per chunk
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS lava falls reach the ground :: 7 open ends in 2862 blocks of lava above the ocean
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS mobs spawn :: 82 mobs
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS portal arrival :: minecraft:the_nether 0, 117, 5 health 20.0
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS server tick time :: 4.7 ms
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the picture finishes drawing :: 200 ticks
+[00:24:32] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome warped :: BlockPos{x=-1048, y=90, z=52}
+[00:24:56] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Ashen King matches the drawing :: 687633 0 chests 2/2 spawners 0 
+[00:24:57] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Ashen King matches the drawing :: 687633 0 chests 2/2 spawners 0 
+[00:25:03] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 got its towers :: 1807 window blocks, 2 spawners, 7 chests
+[00:25:03] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 is dark enough for wither skeletons :: 96% of 4501 floor blocks
+[00:25:04] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 1 found :: [1108, 48, 974, 1331, 70, 1169, 1224, 1048, 137]
+[00:25:09] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Worldforge matches the drawing :: 682179 0 chests 2/2 spawners 0 
+[00:25:10] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Worldforge matches the drawing :: 682179 0 chests 2/2 spawners 0 
+[00:25:24] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Bone Wyrm matches the drawing :: 680248 0 chests 4/4 spawners 1 
+[00:25:25] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Bone Wyrm matches the drawing :: 680248 0 chests 4/4 spawners 1 
+[00:25:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 0 got its towers :: 1318 window blocks, 1 spawners, 8 chests
+[00:25:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 1 found :: [586, 29, 1371, 661, 102, 1410, 632, 1416, 168]
+[00:26:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Heartwood matches the drawing :: 915103 630 chests 5/5 spawners 0 216,98,-282 want CNYL got Block{minecraft:netherrack} | 231,96,-245 want CNYL got Block{minecraft:netherrack} | 226,97,-241 want CNYL got Block{minecraft:netherrack} | 226,97,-240 want CNYL got Block{minecraft:netherrack} | 225,97,-239 want CNYL got Block{minecraft:netherrack} | 228,97,-239 want CNYL got Block{minecraft:netherrack} | 224,97,-238 want CNYL got Block{minecraft:netherrack} | 
+[00:26:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Heartwood matches the drawing :: 915103 630 chests 5/5 spawners 0 216,98,-282 want CNYL got Block{minecraft:netherrack} | 231,96,-245 want CNYL got Block{minecraft:netherrack} | 226,97,-241 want CNYL got Block{minecraft:netherrack} | 226,97,-240 want CNYL got Block{minecraft:netherrack} | 225,97,-239 want CNYL got Block{minecraft:netherrack} | 228,97,-239 want CNYL got Block{minecraft:netherrack} | 224,97,-238 want CNYL got Block{minecraft:netherrack} | 
+[00:26:19] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there before :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:26:19] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is old before :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:26:21] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal before :: 1 item frames, 1 named striders
+[00:26:34] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS a player who stood in the old Nether is moved out :: minecraft:overworld
+[00:26:52] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:26:52] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new after :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:26:53] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after :: 1 item frames, 1 named striders
+[00:27:08] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS Soulfire Cathedral matches the drawing :: 717049 0 chests 1/1 spawners 0 
+[00:27:11] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS Soulfire Cathedral matches the drawing :: 717049 0 chests 1/1 spawners 0 
+[00:28:32] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS nothing from the overworld in the Nether :: 0 
+[00:28:32] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the player is in one world only :: 1
+[00:28:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome soul :: BlockPos{x=-600, y=90, z=500}
+[00:30:58] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 1 got its towers :: 1278 window blocks, 1 spawners, 6 chests
+[00:31:00] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 0 found :: [-790, 29, -21, -715, 102, 18, -744, 24, 167]
+[00:31:00] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 0 got its towers :: 1318 window blocks, 1 spawners, 8 chests
+[00:31:00] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 1 found :: [586, 29, 1371, 661, 102, 1410, 632, 1416, 168]
+[00:31:00] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS bastion 1 got its towers :: 1278 window blocks, 1 spawners, 6 chests
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 found :: [132, 48, -103, 354, 76, 69, 248, 24, 148]
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 got its towers :: 1807 window blocks, 2 spawners, 7 chests
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 0 is dark enough for wither skeletons :: 96% of 4501 floor blocks
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 1 found :: [1108, 48, 974, 1331, 70, 1169, 1224, 1048, 137]
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 1 got its towers :: 1708 window blocks, 2 spawners, 9 chests
+[00:31:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS fortress 1 is dark enough for wither skeletons :: 92% of 5197 floor blocks
+[00:32:16] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome basalt :: BlockPos{x=-728, y=90, z=692}
+[00:36:26] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome wastes :: BlockPos{x=-536, y=90, z=436}
+[00:37:23] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Worldforge matches the drawing :: 682179 0 chests 2/2 spawners 0 
+[00:37:33] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there later :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:37:33] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new later :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:37:35] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal later :: 1 item frames, 1 named striders
+[00:37:46] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after saving and loading :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:37:46] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new after saving and loading :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:37:48] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after saving and loading :: 1 item frames, 1 named striders
+[00:37:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after undo :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:37:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is old after undo :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:38:01] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after undo :: 1 item frames, 1 named striders
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Worldforge matches the drawing :: 682179 0 chests 2/2 spawners 0 
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS a player who stood in the old Nether is moved out :: minecraft:overworld
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after saving and loading :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there after undo :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there before :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS builds are there later :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after :: 1 item frames, 1 named striders
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after saving and loading :: 1 item frames, 1 named striders
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal after undo :: 1 item frames, 1 named striders
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal before :: 1 item frames, 1 named striders
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS item frame and named animal later :: 1 item frames, 1 named striders
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS nothing from the overworld in the Nether :: 0 
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new after :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new after saving and loading :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is new later :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=0 new=121/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is old after undo :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the land is old before :: wood=442 portal=6 known=6 diamonds=7 ingots=3 roof=121 lone=6 new=0/121
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the plain server made a Nether :: /home/runner/work/nether-ascended/nether-ascended/vanilla/world/DIM-1
+[00:40:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS the player is in one world only :: 1
+[00:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome basalt :: BlockPos{x=-728, y=90, z=692}
+[00:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome crimson :: BlockPos{x=-600, y=90, z=372}
+[00:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome soul :: BlockPos{x=-600, y=90, z=500}
+[00:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome warped :: BlockPos{x=-1048, y=90, z=52}
+[00:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome wastes :: BlockPos{x=-536, y=90, z=436}

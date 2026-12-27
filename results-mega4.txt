@@ -1,0 +1,13 @@
+[00:21:40] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command
+[00:21:40] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command took 0 s
+[00:21:40] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- The Bone Wyrm
+[00:22:58] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 14_the_bone_wyrm_1
+[00:22:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 14_the_bone_wyrm_1 after 78694 ms
+[00:24:20] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 14_the_bone_wyrm_2
+[00:24:21] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 14_the_bone_wyrm_2 after 82409 ms
+[00:25:23] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 14_the_bone_wyrm_3
+[00:25:24] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 14_the_bone_wyrm_3 after 62626 ms
+[00:25:24] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Bone Wyrm matches the drawing :: 680248 0 chests 4/4 spawners 1 
+[00:25:24] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- The Bone Wyrm took 224 s
+[00:25:25] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ==== SUMMARY
+[00:25:25] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Bone Wyrm matches the drawing :: 680248 0 chests 4/4 spawners 1 

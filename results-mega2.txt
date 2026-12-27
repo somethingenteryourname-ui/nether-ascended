@@ -1,0 +1,13 @@
+[00:20:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command
+[00:20:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command took 0 s
+[00:20:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- The Heartwood
+[00:22:50] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 12_the_heartwood_1
+[00:22:51] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 12_the_heartwood_1 after 112100 ms
+[00:25:05] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 12_the_heartwood_2
+[00:25:07] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 12_the_heartwood_2 after 135815 ms
+[00:26:11] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 12_the_heartwood_3
+[00:26:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 12_the_heartwood_3 after 65101 ms
+[00:26:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Heartwood matches the drawing :: 915103 630 chests 5/5 spawners 0 216,98,-282 want CNYL got Block{minecraft:netherrack} | 231,96,-245 want CNYL got Block{minecraft:netherrack} | 226,97,-241 want CNYL got Block{minecraft:netherrack} | 226,97,-240 want CNYL got Block{minecraft:netherrack} | 225,97,-239 want CNYL got Block{minecraft:netherrack} | 228,97,-239 want CNYL got Block{minecraft:netherrack} | 224,97,-238 want CNYL got Block{minecraft:netherrack} | 
+[00:26:12] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- The Heartwood took 313 s
+[00:26:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ==== SUMMARY
+[00:26:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Heartwood matches the drawing :: 915103 630 chests 5/5 spawners 0 216,98,-282 want CNYL got Block{minecraft:netherrack} | 231,96,-245 want CNYL got Block{minecraft:netherrack} | 226,97,-241 want CNYL got Block{minecraft:netherrack} | 226,97,-240 want CNYL got Block{minecraft:netherrack} | 225,97,-239 want CNYL got Block{minecraft:netherrack} | 228,97,-239 want CNYL got Block{minecraft:netherrack} | 224,97,-238 want CNYL got Block{minecraft:netherrack} | 

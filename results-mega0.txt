@@ -1,0 +1,13 @@
+[00:21:04] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command
+[00:21:04] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command took 0 s
+[00:21:04] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- The Ashen King
+[00:22:16] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 10_the_ashen_king_1
+[00:22:17] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 10_the_ashen_king_1 after 72751 ms
+[00:23:52] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 10_the_ashen_king_2
+[00:23:53] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 10_the_ashen_king_2 after 96425 ms
+[00:24:55] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 10_the_ashen_king_3
+[00:24:56] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 10_the_ashen_king_3 after 62627 ms
+[00:24:56] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Ashen King matches the drawing :: 687633 0 chests 2/2 spawners 0 
+[00:24:56] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- The Ashen King took 232 s
+[00:24:57] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ==== SUMMARY
+[00:24:57] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Ashen King matches the drawing :: 687633 0 chests 2/2 spawners 0 

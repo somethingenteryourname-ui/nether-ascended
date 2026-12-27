@@ -1,0 +1,13 @@
+[00:20:58] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command
+[00:20:58] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command took 0 s
+[00:20:58] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- The Worldforge
+[00:22:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 13_the_worldforge_1
+[00:22:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 13_the_worldforge_1 after 76098 ms
+[00:23:47] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 13_the_worldforge_2
+[00:23:48] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 13_the_worldforge_2 after 93382 ms
+[00:25:08] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 13_the_worldforge_3
+[00:25:08] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 13_the_worldforge_3 after 80459 ms
+[00:25:09] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Worldforge matches the drawing :: 682179 0 chests 2/2 spawners 0 
+[00:25:09] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- The Worldforge took 250 s
+[00:25:10] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ==== SUMMARY
+[00:25:10] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS The Worldforge matches the drawing :: 682179 0 chests 2/2 spawners 0 

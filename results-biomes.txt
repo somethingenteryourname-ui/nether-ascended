@@ -1,0 +1,35 @@
+[00:20:54] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command
+[00:20:54] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- command took 0 s
+[00:20:54] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- biomes
+[00:20:54] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome crimson :: BlockPos{x=-600, y=90, z=372}
+[00:22:41] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 3_crimson_a
+[00:22:43] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 3_crimson_a after 106632 ms
+[00:24:30] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 3_crimson_b
+[00:24:32] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 3_crimson_b after 109055 ms
+[00:24:32] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome warped :: BlockPos{x=-1048, y=90, z=52}
+[00:26:01] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 3_warped_a
+[00:26:02] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 3_warped_a after 89309 ms
+[00:28:57] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 3_warped_b
+[00:28:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 3_warped_b after 177215 ms
+[00:28:59] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome soul :: BlockPos{x=-600, y=90, z=500}
+[00:30:19] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 3_soul_a
+[00:30:20] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 3_soul_a after 80557 ms
+[00:32:14] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 3_soul_b
+[00:32:16] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 3_soul_b after 116065 ms
+[00:32:16] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome basalt :: BlockPos{x=-728, y=90, z=692}
+[00:34:20] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 3_basalt_a
+[00:34:21] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 3_basalt_a after 125282 ms
+[00:36:25] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 3_basalt_b
+[00:36:26] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 3_basalt_b after 125285 ms
+[00:36:26] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome wastes :: BlockPos{x=-536, y=90, z=436}
+[00:38:30] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 3_wastes_a
+[00:38:32] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 3_wastes_a after 125366 ms
+[00:40:36] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST chunks still drawing for 3_wastes_b
+[00:40:37] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST screenshot 3_wastes_b after 125519 ms
+[00:40:37] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ---- biomes took 1182 s
+[00:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST ==== SUMMARY
+[00:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome crimson :: BlockPos{x=-600, y=90, z=372}
+[00:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome warped :: BlockPos{x=-1048, y=90, z=52}
+[00:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome soul :: BlockPos{x=-600, y=90, z=500}
+[00:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome basalt :: BlockPos{x=-728, y=90, z=692}
+[00:40:38] [Test thread/INFO] (Minecraft) [STDOUT]: NETHERTEST CHECK PASS biome wastes :: BlockPos{x=-536, y=90, z=436}
