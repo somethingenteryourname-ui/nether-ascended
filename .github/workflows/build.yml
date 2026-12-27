@@ -51,7 +51,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [rebuild]
+        part: [mega0, mega1, mega2, mega3, mega4, fortress, bastion, biomes, portal, rebuild]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
